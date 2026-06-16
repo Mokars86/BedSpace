@@ -1,0 +1,10 @@
+{
+  "appId": "com.mokars.bedspace",
+  "appName": "BedSpace",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#3b82f6"
+    }
+  }
+}
